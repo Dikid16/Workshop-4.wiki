@@ -4,4 +4,5 @@ Para el proceso del diseño, lo primero que se realizó fue el diagrama lógico,
 * Cuando **a** se activa, significa que el tanque está vacío y que el sistema está encendido. 
 * **b** representa el primer sensor y al activarse este significa que el nivel de llenado del tanque está muy bajo.
 * Para que el estado esté en el nivel **correcto**, 
-![W4](https://github.com/Dikid16/Workshop-4/assets/65243655/02b55888-05bc-4c37-92a4-1c386537363d)
+
+![W4](https://github.com/Dikid16/Workshop-4/assets/65243655/d2f878ff-0ed0-4c05-9160-23d2a51f8d29)
