@@ -2,9 +2,9 @@ En el siguiente reporte, se explicará todo el proceso de diseño, desarrollo e 
 ## Diseño
 Para el proceso del diseño, lo primero que se realizó fue el diagrama lógico, en el cuál se ingresan 4 entradas, que corresponden a cada estado del tanque. 
 La nomenclatura para las entradas que usamos fue: 
-* a corresponde al sensor de tanque vacío
-* b corresponde al sensor al nivel mínimo de llenado
-* c corresponde al sensor de cuando el tanque está lleno en su totalidad
+* a corresponde al sensor de tanque vacío.
+* b corresponde al sensor al nivel mínimo de llenado.
+* c corresponde al sensor de cuando el tanque está lleno en su totalidad.
 A continuación, se explicarán los distintos estados con su funcionamiento, entradas y salidas, para cumplir los requisitos del taller.
 * Para el 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
