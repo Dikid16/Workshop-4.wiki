@@ -154,12 +154,10 @@ td
 6 | 1 | 1 | 0 | 1 | 0 | 0 | 0 | 0
 7 | 1 | 1 | 1 | 0 | 1 | 0 | 0 | 0
 
-
+![W4](https://github.com/Dikid16/Workshop-4/assets/65243655/d2f878ff-0ed0-4c05-9160-23d2a51f8d29)
 ![Captura de pantalla 2024-03-31 192930](https://github.com/Dikid16/Workshop-4/assets/102059573/d1d2b75b-6e60-4631-9676-9e89f3932eae)
 ![Fantabulous Uusam](https://github.com/Dikid16/Workshop-4/assets/102059573/ea0a1953-43a9-4d9f-afa1-b050da109cce)
 
 </body>
 
 </html>
-
-![W4](https://github.com/Dikid16/Workshop-4/assets/65243655/d2f878ff-0ed0-4c05-9160-23d2a51f8d29)
