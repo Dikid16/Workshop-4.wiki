@@ -7,7 +7,14 @@ La nomenclatura para las entradas que usamos fue:
 * c corresponde al sensor de cuando el tanque está lleno en su totalidad.
 
 A continuación, se explicarán los distintos estados con su funcionamiento, entradas y salidas, para cumplir los requisitos del taller.
-* Para el 
+En las columnas de a, b y c, tenemos las entradas. Que en el taller corresponden a los sensores b1, b2, b3. Las columnas restantes, son las salidas:
+* Co corresponde al estado correcto.
+* MA corresponde al estado de muy alto.
+* MB corresponde al estado de muy bajo.
+* V corresponde al estado de vacío.
+* E corresponde al estado de error.
+
+Así se cumplen los requisitos
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
@@ -136,7 +143,7 @@ td
 <body link="#467886" vlink="#96607D">
 
 
-  | a (b1) | b (B2) | c (b3) | Co | MA | MB | V | E
+  | a (b1) | b (b2) | c (b3) | Co | MA | MB | V | E
 -- | -- | -- | -- | -- | -- | -- | -- | --
 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0
 1 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 1
