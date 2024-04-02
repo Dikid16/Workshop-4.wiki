@@ -162,7 +162,20 @@ Con base en el diseño anterior, se implementó en CODESYS el diagrama ladder de
 Cada una de las variables que se observan son de tipo boleano y aplicando la lógica se pudo objervar el funcionamiento de la automatización del tanque.
 Además, se agregó cómo se vería el proceso de forma visual:
 
+Tanque vacio
+![VacioCode](https://github.com/Dikid16/Workshop-4/assets/102059573/cee53c52-08e4-4cc8-a3c5-e034d650366c)
+
+Tanque con nivel muy bajo
 ![Visualiza](https://github.com/Dikid16/Workshop-4/assets/102059573/7c9069f0-0dbc-4d80-9e46-bc1a0a35685d)
+
+Tanque con nivel correcto
+![CorrectoCode](https://github.com/Dikid16/Workshop-4/assets/102059573/8b8d8816-b828-48b8-864a-147798ea3e93)
+
+Tanque con nivel muy alto
+![LlenoCode](https://github.com/Dikid16/Workshop-4/assets/102059573/1b27884e-36db-47a9-b3d9-bb2a57a7306e)
+
+Error en los sensores
+![ErrorCode](https://github.com/Dikid16/Workshop-4/assets/102059573/ad0884da-6f64-4b49-a05f-1c0f217ff111)
 
 Para tener una guía de la construcción física del prototipo, se realizó un diseño haciendo uso de la herrammienta de Tinkercad utilizando los elementos necesarios como los leds, resistencias, switches y cables. Esto con el objetivo de ahorrar tiempo y recursos a la hora de la implementación real.
 ![Fantabulous Uusam](https://github.com/Dikid16/Workshop-4/assets/102059573/ea0a1953-43a9-4d9f-afa1-b050da109cce)
