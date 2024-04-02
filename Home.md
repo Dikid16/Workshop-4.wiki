@@ -170,6 +170,7 @@ Para tener una guía de la construcción física del prototipo, se realizó un d
 ## Implementación
 Teniendo en cuenta el diseño en Tinkercad, se consiguieron cada uno de los materiales necesarios para la construcción del prototipo. Ya teniendo todo lo necesario como la programación en OpenPLC con la lógica del diseño de automatización, el Arduino UNO y la protoboard, se transfirió el código al arduino desde OpenPLC, haciendo coincidir las variables de entrada y salida creadas con las entradas y salidas digitales del arduino. De esta forma, el siguiente paso es realizar las conexiones teniendo en cuenta que estas deben estar en los pines del arduino adecuados.
 Entonces al terminar con la construcción del prototipo lo único que queda es comprobar que al mover los switches sigue la lógica del diseño realizado.
+También cabe resaltar que se nos presentaron unos errores al usar las salidas analógicas al momento de correr el programa en OpenPLC, por lo que añadimos una entrada digital en la configuración antes de subirlo al Arduino, lo que le dio solución al problema. Ya que inicialmente, la documentación nos brinda solo 4 salidas digitales y requeriamos 5.
 ## Pruebas
 ![Vacio](https://github.com/Dikid16/Workshop-4/assets/102059573/9536c235-c49a-43e4-9a0c-f0178c2b6a25)
 ![Bajo](https://github.com/Dikid16/Workshop-4/assets/102059573/d9ddbe37-c344-414f-b184-803413cc8581)
