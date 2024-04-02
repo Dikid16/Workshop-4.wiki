@@ -162,10 +162,13 @@ Con base en el diseño anterior, se implementó en CODESYS el diagrama ladder de
 Cada una de las variables que se observan son de tipo boleano y aplicando la lógica se pudo objervar el funcionamiento de la automatización del tanque.
 Además, se agregó cómo se vería el proceso de forma visual:
 ![Visualiza](https://github.com/Dikid16/Workshop-4/assets/102059573/7c9069f0-0dbc-4d80-9e46-bc1a0a35685d)
+
+Para tener una guía de la construcción física del prototipo, se realizó un diseño haciendo uso de la herrammienta de Tinkercad utilizando los elementos necesarios como los leds, resistencias, switches y cables. Esto con el objetivo de ahorrar tiempo y recursos a la hora de la implementación real.
 ![Fantabulous Uusam](https://github.com/Dikid16/Workshop-4/assets/102059573/ea0a1953-43a9-4d9f-afa1-b050da109cce)
 
 ## Implementación
-
+Teniendo en cuenta el diseño en Tinkercad, se consiguieron cada uno de los materiales necesarios para la construcción del prototipo. Ya teniendo todo lo necesario como la programación en OpenPLC con la lógica del diseño de automatización, el Arduino UNO y la protoboard, se transfirió el código al arduino desde OpenPLC, haciendo coincidir las variables de entrada y salida creadas con las entradas y salidas digitales del arduino. De esta forma, el siguiente paso es realizar las conexiones teniendo en cuenta que estas deben estar en los pines del arduino adecuados.
+Entonces al terminar con la construcción del prototipo lo único que queda es comprobar que al mover los switches sigue la lógica del diseño realizado.
 ## Pruebas
 </body>
 
