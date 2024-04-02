@@ -164,6 +164,9 @@ Además, se agregó cómo se vería el proceso de forma visual:
 ![Visualiza](https://github.com/Dikid16/Workshop-4/assets/102059573/7c9069f0-0dbc-4d80-9e46-bc1a0a35685d)
 ![Fantabulous Uusam](https://github.com/Dikid16/Workshop-4/assets/102059573/ea0a1953-43a9-4d9f-afa1-b050da109cce)
 
+## Implementación
+
+## Pruebas
 </body>
 
 </html>
