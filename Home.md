@@ -155,7 +155,11 @@ td
 7 | 1 | 1 | 1 | 0 | 1 | 0 | 0 | 0
 
 ![W4](https://github.com/Dikid16/Workshop-4/assets/65243655/d2f878ff-0ed0-4c05-9160-23d2a51f8d29)
+Con base en el diseño anterior, se implementó en CODESYS el diagrama ladder de la siguiente manera:
 ![Captura de pantalla 2024-03-31 192930](https://github.com/Dikid16/Workshop-4/assets/102059573/d1d2b75b-6e60-4631-9676-9e89f3932eae)
+Cada una de las variables que se observan son de tipo boleano y aplicando la lógica se pudo objervar el funcionamiento de la automatización del tanque.
+Además, se agregó cómo se vería el proceso de forma visual:
+![Visualiza](https://github.com/Dikid16/Workshop-4/assets/102059573/7c9069f0-0dbc-4d80-9e46-bc1a0a35685d)
 ![Fantabulous Uusam](https://github.com/Dikid16/Workshop-4/assets/102059573/ea0a1953-43a9-4d9f-afa1-b050da109cce)
 
 </body>
