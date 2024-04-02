@@ -161,6 +161,7 @@ Con base en el diseño anterior, se implementó en CODESYS el diagrama ladder de
 
 Cada una de las variables que se observan son de tipo boleano y aplicando la lógica se pudo objervar el funcionamiento de la automatización del tanque.
 Además, se agregó cómo se vería el proceso de forma visual:
+
 ![Visualiza](https://github.com/Dikid16/Workshop-4/assets/102059573/7c9069f0-0dbc-4d80-9e46-bc1a0a35685d)
 
 Para tener una guía de la construcción física del prototipo, se realizó un diseño haciendo uso de la herrammienta de Tinkercad utilizando los elementos necesarios como los leds, resistencias, switches y cables. Esto con el objetivo de ahorrar tiempo y recursos a la hora de la implementación real.
